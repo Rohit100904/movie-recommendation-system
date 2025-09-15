@@ -1,0 +1,17 @@
+streamlit==1.37.1
+pandas==2.2.2
+scikit-learn==1.3.2
+numpy==1.26.4
+pickle5==0.0.11
+
+Notes:
+
+streamlit → for the interactive UI
+
+pandas → for movie dataset handling
+
+scikit-learn → for similarity computations (cosine similarity)
+
+numpy → required by scikit-learn (even if your app does not explicitly import it)
+
+pickle5 → backward compatibility for pickle files (especially if some were created in older Python versions)
